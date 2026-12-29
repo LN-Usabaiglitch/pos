@@ -1,0 +1,404 @@
+<!doctype html><html lang="lo"><head><script>window.solo=true</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sabaidee · Restaurant POS</title><meta name="theme-color" content="#116550"><style>@font-face{font-display:swap;font-family:lao;src:url(lao.ttf)}@font-face{font-display:swap;font-family:thai;src:url(thai.ttf)}
+*{box-sizing:border-box}body{margin:0;color:#202e2a;background:#f5f6f2;font:15px/1.48 Arial,lao,thai,sans-serif;--brand:#116550;--light:color-mix(in srgb,var(--brand) 9%,white)}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #dee3df;border-radius:11px;padding:10px 14px;background:white;min-width:0;max-width:100%}button{cursor:pointer;font-weight:600;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.15s}button:hover{filter:brightness(.96);border-color:var(--brand)}button:active{transform:scale(.98)}button:disabled{opacity:.48;cursor:default}input,select,textarea{width:100%}input:focus,select:focus{outline:2px solid var(--brand)}input[type=checkbox]{width:20px;height:20px;accent-color:var(--brand);vertical-align:middle}label{display:block;margin:12px 0;font-size:14px}label input,label select{margin-top:4px}svg{width:21px;height:21px;flex:none;vertical-align:middle}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.5px}h2{font-size:20px}h3{font-size:17px}small,.muted{font-size:13px;color:#66736e}b,strong{font-weight:700}hr{border:none;border-top:1px solid #e4e7e3;margin:16px 0}.row,.between,.bar,.tabs,.brand,.profile{display:flex;gap:10px;align-items:center}.between{justify-content:space-between}.wrap{flex-wrap:wrap}.grow{flex:1;min-width:0}.stack{display:grid;gap:12px;align-content:start}.primary,.tabs .on{background:var(--brand);border-color:var(--brand);color:#fff}.soft{background:var(--light);border-color:transparent;color:var(--brand)}.danger{background:#fff1ef;color:#be3829;border-color:#ffdad3}.wide{width:100%}.plain{background:transparent;border-color:transparent}.square{padding:8px;min-width:42px}.logo{height:43px;width:43px;background:var(--brand);color:white;display:grid;place-items:center;border-radius:14px;object-fit:cover}.logo svg{width:28px;height:28px}.brand{font-size:20px}.brand small{display:block;font:700 10px Arial;letter-spacing:2px;color:#72817b}.bar{height:74px;background:white;border-bottom:1px solid #e5e8e2;padding:0 26px;position:sticky;top:0;z-index:4;justify-content:space-between}.bar .profile{border-left:1px solid #ddd;padding-left:18px}.avatar{width:37px;height:37px;background:#ffe9ce;color:#8c4d22;border-radius:50%;display:grid;place-items:center}.pill{font-size:12px;padding:5px 10px;border-radius:22px;display:inline-flex;align-items:center;gap:6px;font-weight:600;background:#eef0ed;white-space:nowrap}.dot{display:inline-block;border-radius:50%;width:8px;height:8px;background:currentColor}.ok{color:#087653;background:#e5f6eb}.amber{color:#a85b00;background:#fff1d7}.red{color:#b53239;background:#ffe9e9}.shell{display:grid;grid-template-columns:102px minmax(0,1fr);min-height:calc(100dvh - 74px)}nav{background:#fff;border-right:1px solid #e3e7e2;padding:20px 9px;display:flex;gap:6px;flex-direction:column;position:sticky;top:74px;height:calc(100dvh - 74px);overflow:auto}nav button{border:none;flex-direction:column;gap:5px;color:#65736e;font-size:13px;min-height:68px;padding:8px 2px}nav button.active{color:var(--brand);background:var(--light)}nav svg{width:23px;height:23px}.work{display:grid;grid-template-columns:minmax(0,1fr) clamp(330px,28vw,430px);align-items:start}main,aside{padding:25px;min-width:0}aside{position:sticky;top:74px;height:calc(100dvh - 74px);background:white;border-left:1px solid #e1e6df;display:flex;flex-direction:column;gap:15px;overflow:auto}.tabs{overflow-x:auto;scrollbar-width:none;padding:2px 0;gap:7px;margin:17px 0}.tabs button{white-space:nowrap;border-radius:26px;padding:9px 16px;min-height:41px;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:14px}.table{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:12px;background:#fff;border:1px solid #e0e6df;border-radius:18px;padding:15px;text-align:left;box-shadow:0 2px 4px #253a2904;min-height:149px}.table.selected{outline:2px solid var(--brand);outline-offset:1px}.table .number{font-size:24px;font-weight:700;line-height:1.2}.table .seat{width:44px;height:32px;display:grid;place-items:center;border-radius:8px;position:relative;margin:5px auto}.seat:before,.seat:after{content:'';position:absolute;top:-5px;background:currentColor;opacity:.55;width:12px;height:3px;left:7px;box-shadow:18px 0,0 39px,18px 39px;border-radius:4px}.seat:after{display:none}.table small{font-weight:400;font-size:12px}.table .pill{font-size:12px;padding:4px 8px}.dash{background:#e2e6e0;height:1px;margin:3px 0}.ghost{color:#899990;font-weight:400}.card,dialog{background:white;border:1px solid #e1e6df;border-radius:18px;padding:18px;min-width:0}.photo{background-image:url(food.webp);background-size:400% 300%;background-position:var(--x) var(--y);aspect-ratio:1.43;width:100%;border-radius:12px;object-fit:cover;display:block}.thumb{width:49px;height:49px;flex:none;border-radius:11px}.dish{display:flex;align-items:stretch;flex-direction:column;text-align:left;padding:8px;gap:8px;border-radius:16px}.dish b{padding:0 4px}.dish .between{padding:0 4px;color:var(--brand);margin-top:auto}.plus{display:grid;place-items:center;background:var(--light);width:32px;height:32px;border-radius:10px;font-size:22px}.cart{flex:1;overflow:auto;min-height:120px}.line{padding:13px 0;border-bottom:1px dashed #dbe0db;font-size:14px}.line small{display:block;overflow-wrap:anywhere}.line .row{gap:7px}.line button{min-height:34px;padding:4px 9px}.sum{font-size:23px;color:var(--brand)}.cta{min-height:51px;font-size:16px}.empty{padding:40px 8px;text-align:center;color:#77857d}.empty svg{display:block;width:46px;height:46px;margin:0 auto 12px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:15px;align-items:start}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:12px}.metrics h2{color:var(--brand);margin-top:6px}.meter{background:#eff1ef;border-radius:5px;height:7px;margin:7px 0 15px}.meter i{display:block;height:100%;background:var(--brand);border-radius:inherit}dialog{width:min(500px,95vw);max-height:92dvh;padding:23px;color:inherit;box-shadow:0 20px 80px #0a201933}dialog::backdrop{background:#11221d69;backdrop-filter:blur(3px)}dialog .photo{aspect-ratio:2.2}#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#122d25;color:white;padding:14px 22px;z-index:12;border-radius:15px;max-width:90vw;pointer-events:none}#toast:empty,#paper,.mobile{display:none}.center{max-width:460px;margin:10vh auto}.center .brand{margin-bottom:30px}.paper{font-size:14px;color:black;white-space:normal;overflow-wrap:anywhere}.off{opacity:.5}summary{cursor:pointer;padding:9px 0}form{margin:0}.qr{max-width:185px;display:block;margin:auto}.warn{border-left:5px solid #df5553}.scroll{overflow:auto}.note{color:#99601a}.line .price{white-space:nowrap}.card h3{overflow-wrap:anywhere}
+@media(min-width:1500px){.grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}}
+@media(max-width:1100px){main,aside{padding:16px}.grid{gap:10px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}.table{padding:12px}.shell{grid-template-columns:83px minmax(0,1fr)}.work{grid-template-columns:minmax(0,1fr) 310px}.bar{padding:0 14px}.hide-md{display:none}}
+@media(max-width:850px){.shell,.work{display:block}.mobile{display:flex}.desktop{display:none!important}.bar{height:62px;padding:0 12px}.bar .row{gap:5px}.bar button{padding:7px;min-width:36px}.brand{font-size:17px;gap:7px}.logo{height:36px;width:36px}.bar .pill{font-size:11px;padding:5px 7px}nav{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:5;flex-direction:row;height:auto;padding:4px 5px calc(5px + env(safe-area-inset-bottom));border-top:1px solid #ddd;gap:2px}nav button{flex:1;min-width:54px;min-height:57px;font-size:11px;white-space:nowrap;gap:2px}main{padding:17px 13px 147px}h1{font-size:22px}.grid{grid-template-columns:repeat(auto-fill,minmax(145px,1fr))}.table{min-height:136px}.table .number{font-size:21px}aside{display:none}aside.open{display:flex;position:fixed;inset:0;height:100dvh;z-index:7;padding-bottom:calc(17px + env(safe-area-inset-bottom))}.basket{position:fixed;bottom:calc(78px + env(safe-area-inset-bottom));left:12px;right:12px;box-shadow:0 6px 12px #2222;justify-content:space-between;z-index:3}#toast{bottom:144px;width:max-content}dialog{padding:16px}.tabs{margin:13px 0}.tabs button{font-size:13px;padding:8px 12px}.dish{font-size:14px}.center{margin:8vh 12px}.card{padding:14px}}
+@media print{#app,dialog,#toast{display:none!important}body{background:white}#paper{display:block}dialog::backdrop{display:none}.card,.line{break-inside:avoid}.paper{margin:auto}}
+</style></head><body>
+<div id="app"><div style="padding:32px"><h1>Sabaidee POS</h1><p id="hint">กำลังเปิดหน้าโต๊ะอาหาร…</p><br><a href="?retry=2">โหลดใหม่</a></div></div><dialog id="modal"></dialog><div id="toast" role="status"></div><section id="paper"></section>
+<script>
+window.onerror=function(msg,src,line){var h=document.getElementById('hint');if(h)h.textContent='เปิดไม่ได้ · '+msg+' · '+line}
+var memory={},db;
+try{db=window.localStorage;db.setItem('sd:check','1');db.removeItem('sd:check')}catch(e){db=null;window.temporary=true}
+window.demoStore={getItem:function(k){if(k in memory)return memory[k];try{return db&&db.getItem(k)}catch(e){return null}},setItem:function(k,v){memory[k]=v;try{db.setItem(k,v)}catch(e){window.temporary=true}}}
+if(!Array.prototype.at)Array.prototype.at=function(i){return this[i<0?this.length+i:i]}
+function copyData(v){return JSON.parse(JSON.stringify(v))}
+var box=document.getElementById('modal');if(!box.showModal){box.showModal=function(){this.open=true;this.style.cssText='display:block;position:fixed;inset:5% 0;z-index:100;overflow:auto'};box.close=function(){this.open=false;this.style.display='none'}}
+</script><script>
+const roles=['เจ้าของร้าน','ผู้จัดการ','พนักงานรับออเดอร์','แคชเชียร์','พนักงานครัว'], stages=['รอทำ','กำลังทำ','พร้อมเสิร์ฟ','เสิร์ฟแล้ว'],cats=['อาหารจานเดียว','ส้มตำ','ปิ้งย่าง','เครื่องดื่ม','ของหวาน'],methods=['เงินสด','โอนเงิน','QR Payment']
+const uid=()=>Array.from(crypto.getRandomValues(new Uint8Array(12)),n=>n.toString(16).padStart(2,'0')).join('')
+const total=list=>list.reduce((a,x)=>a+x.qty*x.price,0)
+function check(ok,msg='ข้อมูลไม่ถูกต้อง'){if(!ok)throw Error(msg)}
+const amount=n=>Number.isSafeInteger(n)&&n>=0&&n<=1e9
+function seed(demo=true){
+let s={version:1,rev:0,settings:{name:'ຄົວລາວ',color:'#116550',logo:'',qr:'',paper:'80',late:15,stock:false,count:16,lang:'lo'},menu:['ข้าวกะเพราหมูไข่ดาว','ข้าวผัดกุ้ง','เฝอหมู','ตำลาว','ตำแตง','ไก่ย่าง','หมูปิ้ง','ชาไทยเย็น','มะนาวโซดา','น้ำเปล่า','ข้าวเหนียวมะม่วง','ไอศกรีมกะทิ'].map((name,i)=>({id:'m'+i,name,cat:cats[[0,0,0,1,1,2,2,3,3,3,4,4][i]],pic:i,price:[45,55,40,30,25,65,30,25,20,10,35,25][i]*1000,cost:[20,26,18,12,10,31,13,11,8,4,16,10][i]*1000,options:i<7?'ไม่ใส่ผงชูรส,ไม่ใส่น้ำปลา,เพิ่มเนื้อ':'',on:true,recipe:{}})),stock:[],staff:roles.map((r,i)=>({id:'u'+i,name:['ບຸນມີ','ນ້ອຍ','ດາວ','ຝົນ','ຄຳ'][i],role:i})),bills:[],orders:[],sales:[],log:[],jobs:[],seq:0}
+if(demo){
+for(let [t,ids,min] of [[8,[2,6],32],[2,[1,3,9],24],[6,[5,3,8],12],[11,[4,1],7],[13,[0,7],4],[4,[6,2,9],2]]){
+ act(s,'u2',{type:'send',id:uid(),table:t,lines:ids.map((i,j)=>({id:'m'+i,qty:j==2?2:1,price:s.menu[i].price,note:i===3?'เผ็ดน้อย':''}))},Date.now()-min*60000)
+ let o=s.orders.at(-1);o.lines.forEach(x=>x.stage=min>20?3:min>10?2:min>5?1:0);if(t===8||t===2)s.bills.at(-1).wait=true
+}
+for(let i=0;i<6;i++){let o=s.orders[i];s.sales.push({id:'S00'+(i+1),table:i+1,at:Date.now()-(i+1)*3600000,staff:s.staff[3].name,method:methods[i%3],lines:copyData(o.lines),net:total(o.lines),discount:0,change:0})}
+s.jobs.forEach(j=>j.state='demo')
+}
+return s}
+function items(s,b){return s.orders.filter(o=>o.bill===b).flatMap(o=>o.lines).filter(x=>x.qty>0)}
+function act(s,user,a,at=Date.now()){
+let u=s.staff.find(x=>x.id===user);check(u,'กรุณาเข้าสู่ระบบ')
+let admin=u.role<2, sale=admin||u.role===3,waiter=u.role!==4
+const b=s.bills.find(x=>x.id===a.bill),lines=b?items(s,b.id):[],target=s.bills.find(x=>x.table===a.table&&a.table>0)
+const table=()=>check(Number.isInteger(a.table)&&a.table>0&&a.table<=s.settings.count)
+let result={},detail='',id=()=>uid()
+function job(o){s.jobs.push({id:id(),lang:a.lang==='lo'?'lo':'th',state:'queued',paper:s.settings.paper,at,order:copyData(o)})}
+function consume(x,sign){for(let [key,q] of Object.entries(x.recipe||{})){let r=s.stock.find(z=>z.id===key);check(r&&r.qty+sign*q*x.qty>=-1e-7,'วัตถุดิบไม่พอ');r.qty=+(r.qty+sign*q*x.qty).toFixed(5)}}
+switch(a.type){
+case 'send':{
+ check(waiter&&a.lines.length>0&&a.lines.length<=100)
+ if(a.table)table();else check(a.table===0)
+ check((b&&b.table===a.table)||(!a.bill&&!target),'โต๊ะเปลี่ยนแล้ว กรุณาตรวจอีกครั้ง')
+ let bill=b||{id:id(),at,table:a.table};if(!b)s.bills.push(bill);bill.wait=false
+ let o={id:'K'+String(++s.seq).padStart(4,'0'),bill:bill.id,table:a.table,staff:u.name,at,lines:a.lines.map(l=>{
+ let m=s.menu.find(x=>x.id===l.id);check(m&&m.on&&m.price===l.price,'ราคาเปลี่ยนหรือเมนูปิดขาย');check(Number.isInteger(l.qty)&&l.qty>0&&l.qty<=999&&typeof l.note==='string'&&l.note.length<=500)
+ let x={id:id(),menu:m.id,name:m.name,qty:l.qty,price:m.price,note:l.note,stage:0,cost:m.cost,recipe:s.settings.stock?copyData(m.recipe):{}};consume(x,-1);return x})}
+ s.orders.push(o);job(o);detail=o.id;result={bill:bill.id,order:o.id};break}
+case 'wait':check(waiter&&b);b.wait=true;break
+case 'move':case 'merge':{
+ check(waiter&&b);table();check(a.type==='merge'?target&&target!==b&&target.id===a.target:!target)
+ detail=b.table+' → '+a.table
+ for(let o of s.orders.filter(x=>x.bill===b.id)){o.table=a.table;if(target)o.bill=target.id}
+ if(target){s.bills.splice(s.bills.indexOf(b),1);target.wait=false}else b.table=a.table
+ result.bill=target?.id||b.id;break}
+case 'price':{check(admin&&b&&amount(a.price));let x=lines.find(x=>x.id===a.line);check(x);detail=x.name+' '+x.price+' → '+a.price;x.price=a.price;break}
+case 'cancel':check(admin&&b&&a.reason?.trim());detail=b.table+' '+a.reason+' '+total(lines);lines.forEach(x=>{if(!x.stage)consume(x,1);x.qty=0});s.bills.splice(s.bills.indexOf(b),1);break
+case 'stage':{check(admin||u.role===4);let x=s.orders.flatMap(o=>o.lines).find(x=>x.id===a.line);check(x&&x.stage===a.from&&x.stage<3&&(x.qty||x.paid));x.stage++;detail=x.name;break}
+case 'pay':{
+ check(sale&&b&&methods.includes(a.method)&&amount(a.discount)&&(admin||!a.discount))
+ check(a.snapshot===JSON.stringify(lines.map(x=>[x.id,x.qty,x.price])),'บิลเปลี่ยนแล้ว กรุณาตรวจอีกครั้ง')
+ let paid=[];for(let x of lines){let qty=a.parts[x.id]||0;check(Number.isInteger(qty)&&qty>=0&&qty<=x.qty);if(qty){paid.push({...x,qty});x.paid=(x.paid||0)+qty;x.qty-=qty}}
+ let net=total(paid)-a.discount;check(paid.length&&net>=0&&amount(a.cash)&&a.cash>=net,'ตรวจยอดชำระ')
+ let receipt={id:'S'+String(s.sales.length+1).padStart(3,'0'),at,table:b.table,staff:u.name,lines:paid,method:a.method,discount:a.discount,net,change:a.cash-net}
+ s.sales.push(receipt);detail=receipt.id;result.receipt=receipt.id
+ if(!lines.some(x=>x.qty))s.bills.splice(s.bills.indexOf(b),1);break}
+case 'menu':{check(admin);let m=a.value;check(m.name.trim()&&m.cat.trim()&&amount(m.price)&&(amount(m.cost)||m.cost===null));for(let [k,v] of Object.entries(m.recipe))check(s.stock.some(x=>x.id===k)&&Number.isFinite(v)&&v>0)
+ let old=s.menu.find(x=>x.id===m.id);if(old)Object.assign(old,m);else s.menu.push({...m,id:id()});detail=m.name;break}
+case 'stock':{check(admin&&a.name.trim()&&Number.isFinite(a.qty)&&a.qty>=0);let r=s.stock.find(x=>x.id===a.key);if(r)r.qty=a.qty;else s.stock.push({id:id(),name:a.name,qty:a.qty});detail=a.name+' '+a.qty;break}
+case 'settings':check(admin&&/^#[a-f0-9]{6}$/i.test(a.value.color)&&a.value.name.trim()&&['58','80','A4'].includes(a.value.paper)&&Number.isInteger(a.value.count)&&a.value.count>0&&a.value.count<=200&&!s.bills.some(x=>x.table>a.value.count)&&a.value.late>0);Object.assign(s.settings,a.value);break
+case 'staff':{check(u.role===0&&a.name.trim()&&[1,2,3,4].includes(a.role)&&!s.staff.some(x=>x.name===a.name));let x={id:id(),name:a.name,role:a.role};s.staff.push(x);result.staff=x.id;detail=x.name;break}
+case 'retry':{check(admin);let j=s.jobs.find(j=>j.id===a.key);check(j&&['error','unknown'].includes(j.state));j.state='queued';j.error='';detail=j.order.id;break}
+case 'test':check(admin);job({id:'TEST',at,table:1,staff:u.name,lines:[{name:'ຕຳລາວ • ส้มตำ',note:'เผ็ดน้อย',qty:1}]});break
+default:throw Error('Invalid command')
+}
+s.rev++;s.log.unshift({at,staff:u.name,type:a.type,detail:detail||a.bill||''});return result}
+if(typeof module!='undefined')module.exports={seed,act}
+
+const dict=Object.fromEntries(`ออเดอร์ ອໍເດີ
+จำนวน ຈຳນວນ
+วันที่ ວັນທີ
+เวลา ເວລາ
+กระดาษ ເຈ້ຍ
+กรุณาเข้าสู่ระบบ ກະລຸນາເຂົ້າລະບົບ
+กลับบ้าน ກັບບ້ານ
+กลับไปแก้ไข ກັບໄປແກ້ໄຂ
+กำลังทาน ກຳລັງກິນ
+กำลังทำ ກຳລັງເຮັດ
+กำลังพิมพ์ ກຳລັງພິມ
+กำไรขั้นต้น ກຳໄລຂັ້ນຕົ້ນ
+กู้คืนข้อมูล ກູ້ຂໍ້ມູນຄືນ
+ของหวาน ຂອງຫວານ
+ขาย ຂາຍ
+ข้อมูลไม่ถูกต้อง ຂໍ້ມູນບໍ່ຖືກຕ້ອງ
+ข้าวกะเพราหมูไข่ดาว ເຂົ້າກະເພົາໝູໄຂ່ດາວ
+ข้าวผัดกุ้ง ເຂົ້າຜັດກຸ້ງ
+ข้าวเหนียวมะม่วง ເຂົ້າໜຽວໝາກມ່ວງ
+คงเหลือ ຍັງເຫຼືອ
+คิวพิมพ์ ຄິວພິມ
+ค้นหาเมนู ຄົ້ນຫາເມນູ
+จัดการบิล ຈັດການບິນ
+จัดการเมนู ຈັດການເມນູ
+จาก ຈາກ
+จำนวนโต๊ะ ຈຳນວນໂຕະ
+จำลองสำเร็จ ຈຳລອງສຳເລັດ
+ชาไทยเย็น ຊາໄທເຢັນ
+ชำระเงิน ຊຳລະເງິນ
+ชื่อ ຊື່
+ชื่อร้าน ຊື່ຮ້ານ
+ชื่ออาหาร ຊື່ອາຫານ
+ชื่อและหน่วย ຊື່ແລະຫົວໜ່ວຍ
+ช่วงเวลาขายดี ຊ່ວງຂາຍດີ
+ช่องทางชำระ ວິທີຊຳລະ
+ดูบิล ເບິ່ງບິນ
+ดูใบสั่ง ເບິ່ງໃບສັ່ງ
+ตรวจยอดชำระ ກວດຍອດຊຳລະ
+ตรวจว่าไม่มีใบพิมพ์ซ้ำ ກວດວ່າບໍ່ໄດ້ພິມຊ້ຳ
+ตรวจเครื่องพิมพ์ ກວດເຄື່ອງພິມ
+ตรวจเงินเข้าบัญชีก่อนยืนยัน ກວດເງິນເຂົ້າບັນຊີກ່ອນຢືນຢັນ
+ตัวเลือก คั่นด้วย ຕົວເລືອກ ແຍກດ້ວຍ
+ตั้งค่า ຕັ້ງຄ່າ
+ตำลาว ຕຳລາວ
+ตำแตง ຕຳໝາກແຕງ
+ติดตั้งแอป ຕິດຕັ້ງແອັບ
+ต้นทุน ຕົ້ນທຶນ
+ถึง ເຖິງ
+ทดลอง ທົດລອງ
+ทดสอบพิมพ์ ທົດສອບພິມ
+ทั้งหมด ທັງໝົດ
+นาที ນາທີ
+น้ำเปล่า ນ້ຳດື່ມ
+บันทึก ບັນທຶກ
+บันทึกแล้ว ບັນທຶກແລ້ວ
+บิล ບິນ
+บิลชำระแล้ว ບິນຊຳລະແລ້ວ
+บิลเปิดอยู่ ບິນທີ່ເປີດຢູ່
+ปกติ ປົກກະຕິ
+ประวัติ ປະຫວັດ
+ปิด ປິດ
+ปิดเสียง ປິດສຽງ
+ปิ้งย่าง ປີ້ງຢ່າງ
+ผู้จัดการ ຜູ້ຈັດການ
+พนักงาน ພະນັກງານ
+พนักงานครัว ພະນັກງານຄົວ
+พนักงานรับออเดอร์ ພະນັກງານຮັບອໍເດີ
+พร้อมเสิร์ฟ ພ້ອມເສີບ
+พอดี ພໍດີ
+พิมพ์ ພິມ
+พิมพ์ด้วยตนเอง ພິມດ້ວຍຕົນເອງ
+พิมพ์ใบเสร็จ ພິມໃບຮັບເງິນ
+พิมพ์ไม่สำเร็จ ພິມບໍ່ສຳເລັດ
+มะนาวโซดา ໝາກນາວໂຊດາ
+ยกเลิกบิล ຍົກເລີກບິນ
+ยอดขาย ຍອດຂາຍ
+ยอดตามแคชเชียร์ ຍອດຕາມພະນັກງານ
+ยอดสุทธิ ຍອດສຸດທິ
+ยังไม่มีรายการ ຍັງບໍ່ມີລາຍການ
+ยืนยัน ຢືນຢັນ
+ยืนยันรับเงิน ຢືນຢັນຮັບເງິນ
+ย้ายโต๊ะ ຍ້າຍໂຕະ
+รวมทั้งหมด ລວມທັງໝົດ
+รวมบิล ລວມບິນ
+รหัสพนักงาน ລະຫັດພະນັກງານ
+รหัสไม่ถูกต้อง ລະຫັດບໍ່ຖືກຕ້ອງ
+รอชำระ ລໍຖ້າຈ່າຍ
+รอทำ ລໍຖ້າເຮັດ
+รอพิมพ์ ລໍຖ້າພິມ
+รับออเดอร์ ຮັບອໍເດີ
+รับเงิน ຮັບເງິນ
+ราคา ລາຄາ
+ราคาใหม่ ລາຄາໃໝ່
+รายการรอส่ง ລາຍການລໍຖ້າສົ່ງ
+รายการใหม่ ລາຍການໃໝ່
+รายงาน ລາຍງານ
+รูปอาหาร ຮູບອາຫານ
+ร้านอาหาร ຮ້ານອາຫານ
+ลองอีกครั้ง ລອງອີກຄັ້ງ
+วัตถุดิบ ວັດຖຸດິບ
+วัตถุดิบไม่พอ ວັດຖຸດິບບໍ່ພໍ
+วันนี้ ມື້ນີ້
+ว่าง ຫວ່າງ
+สำรองข้อมูล ສຳຮອງຂໍ້ມູນ
+สีประจำร้าน ສີປະຈຳຮ້ານ
+ส่งครัวแล้ว ສົ່ງເຂົ້າຄົວແລ້ວ
+ส่งรายการใหม่ก่อน ສົ່ງລາຍການໃໝ່ກ່ອນ
+ส่งเข้าครัว ສົ່ງເຂົ້າຄົວ
+ส่งไปเครื่องพิมพ์แล้ว ສົ່ງຫາເຄື່ອງພິມແລ້ວ
+ส่วนลด ສ່ວນຫຼຸດ
+ส้มตำ ຕຳໝາກຫຸ່ງ
+หมวดหมู่ ໝວດໝູ່
+หมายเหตุ ໝາຍເຫດ
+หมูปิ้ง ປີ້ງໝູ
+หลัก ຫຼັກ
+ห้องครัว ຫ້ອງຄົວ
+ออนไลน์ ອອນລາຍ
+ออฟไลน์ ອອບລາຍ
+อาหารจานเดียว ອາຫານຈານດຽວ
+เข้าสู่ระบบ ເຂົ້າລະບົບ
+เครื่องดื่ม ເຄື່ອງດື່ມ
+เงินทอน ເງິນທອນ
+เงินสด ເງິນສົດ
+เจ้าของร้าน ເຈົ້າຂອງຮ້ານ
+เฉลี่ยต่อบิล ສະເລ່ຍຕໍ່ບິນ
+เดือนนี้ ເດືອນນີ້
+เตือนเมื่อเกิน ເຕືອນເມື່ອເກີນ
+เปลี่ยนโต๊ะ ປ່ຽນໂຕະ
+เปิดสต็อกวัตถุดิบ ເປີດສາງວັດຖຸດິບ
+เปิดเสียง ເປີດສຽງ
+เปิดโต๊ะ ເປີດໂຕະ
+เผ็ด ເຜັດ
+เผ็ดกลาง ເຜັດປານກາງ
+เผ็ดน้อย ເຜັດໜ້ອຍ
+เผ็ดมาก ເຜັດຫຼາຍ
+เฝอหมู ເຝີໝູ
+เพิ่มพนักงาน ເພີ່ມພະນັກງານ
+เพิ่มรายการ ເພີ່ມລາຍການ
+เพิ่มรายการแล้ว ເພີ່ມລາຍການແລ້ວ
+เพิ่มวัตถุดิบ ເພີ່ມວັດຖຸດິບ
+เพิ่มอาหาร ເພີ່ມອາຫານ
+เพิ่มเนื้อ ເພີ່ມຊີ້ນ
+เพิ่มเมนู ເພີ່ມເມນູ
+เมนูขายดี ເມນູຂາຍດີ
+เริ่มตัวอย่างใหม่ ເລີ່ມທົດລອງໃໝ່
+เลือกช่วงวันที่ ເລືອກຊ່ວງວັນທີ
+เสิร์ฟแล้ว ເສີບແລ້ວ
+เหตุผลที่ยกเลิก ເຫດຜົນທີ່ຍົກເລີກ
+แคชเชียร์ ພະນັກງານເກັບເງິນ
+แทนที่ข้อมูลทั้งหมด ແທນທີ່ຂໍ້ມູນທັງໝົດ
+แบ่งบิลโดยเลือกจำนวนที่จ่าย ແບ່ງບິນໂດຍເລືອກຈຳນວນທີ່ຈ່າຍ
+โต๊ะ ໂຕະ
+โต๊ะอาหาร ໂຕະອາຫານ
+โลโก้ ໂລໂກ້
+โอนเงิน ໂອນເງິນ
+ใช้รหัสใหม่ ໃຊ້ລະຫັດໃໝ່
+ใบสั่งครัว ໃບສັ່ງຄົວ
+ใบเสร็จ ໃບຮັບເງິນ
+ไก่ย่าง ປີ້ງໄກ່
+ไม่พบรายการ ບໍ່ພົບລາຍການ
+ไม่มีรายการค้าง ບໍ່ມີລາຍການຄ້າງ
+ไม่เผ็ด ບໍ່ເຜັດ
+ไม่ใส่น้ำปลา ບໍ່ໃສ່ນ້ຳປາ
+ไม่ใส่ผงชูรส ບໍ່ໃສ່ແປ້ງນົວ
+ไอศกรีมกะทิ ກະແລັມໝາກພ້າວ`.split('\n').map(l=>[l.slice(0,l.search(/[ກ-ໝ]/)).trim(),l.slice(l.search(/[ກ-ໝ]/))]))
+const pattern=new RegExp(Object.keys(dict).sort((a,b)=>b.length-a.length).join('|'),'g')
+if(typeof module!=='undefined')module.exports={dict,pattern}
+
+function download(name,data,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}
+function archive(files){
+let data=[],dir=[],offset=0,enc=new TextEncoder(),u=(n,k=4)=>Array.from({length:k},(_,i)=>(n>>>(8*i))&255),h=n=>u(n,2)
+for(let [path,value] of Object.entries(files)){
+ let bytes=enc.encode(value),name=enc.encode(path),crc=-1
+ for(let b of bytes){crc^=b;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
+ let base=[...h(20),...h(0),...h(0),...h(0),...h(0x5821),...u(~crc),...u(bytes.length),...u(bytes.length),...h(name.length),0,0]
+ let header=new Uint8Array([...u(0x04034b50),...base,...name]);data.push(header,bytes)
+ dir.push(...u(0x02014b50),...h(20),...base,...u(0),...h(0),...u(0),...u(offset),...name);offset+=header.length+bytes.length
+}
+let n=data.length/2;return new Blob([...data,new Uint8Array(dir),new Uint8Array([...u(0x06054b50),...u(0),...h(n),...h(n),...u(dir.length),...u(offset),0,0])])}
+function excel(){
+const {rows,net,groups,complete,cost}=salesData(),ns='http://schemas.openxmlformats.org/spreadsheetml/2006/main',rel='http://schemas.openxmlformats.org/officeDocument/2006/relationships'
+let table=[[s.settings.name,'LAK',date(Date.now())],['ยอดขาย',net,'ต้นทุน',complete?cost:'—','กำไรขั้นต้น',complete?net-cost:'—'],[],['บิล','วันที่','เวลา','โต๊ะ','พนักงาน','ช่องทางชำระ','ส่วนลด','ยอดสุทธิ'],...rows.map(r=>[r.id,date(r.at),time(r.at),tname(r.table),r.staff,r.method,r.discount,r.net])]
+groups.forEach((g,i)=>table.push([], [groupNames[i],i<2?'จำนวน':'LAK'],...g))
+let xml=table.map((row,i)=>'<row r="'+(i+1)+'" ht="24" customHeight="1">'+row.map((v,j)=>'<c r="'+String.fromCharCode(65+j)+(i+1)+'" s="'+(i===0||i===3||groupNames.includes(row[0])?1:typeof v==='number'?2:0)+'" '+(typeof v==='number'?'t="n"><v>'+v+'</v>':'t="inlineStr"><is><t>'+esc(String(v).replace(pattern,k=>tr(k)))+'</t></is>')+'</c>').join('')+'</row>').join('')
+let links=(...xs)=>'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+xs.map(([name,path],i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/'+name+'" Target="'+path+'"/>').join('')+'</Relationships>'
+download('Sales-'+date(Date.now())+'.xlsx',archive({
+'[Content_Types].xml':'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'+['workbook','worksheets/sheet1','styles'].map((x,i)=>'<Override PartName="/xl/'+x+'.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.'+['sheet.main','worksheet','styles'][i]+'+xml"/>').join('')+'</Types>',
+'_rels/.rels':links(['officeDocument','xl/workbook.xml']),
+'xl/_rels/workbook.xml.rels':links(['worksheet','worksheets/sheet1.xml'],['styles','styles.xml']),
+'xl/workbook.xml':'<workbook xmlns="'+ns+'" xmlns:r="'+rel+'"><sheets><sheet name="Sales" sheetId="1" r:id="rId1"/></sheets></workbook>',
+'xl/styles.xml':'<styleSheet xmlns="'+ns+'"><fonts count="2"><font><sz val="11"/><name val="Leelawadee UI"/></font><font><b/><sz val="12"/><color rgb="FFFFFFFF"/><name val="Leelawadee UI"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF116550"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFill="1"/><xf numFmtId="3" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>',
+'xl/worksheets/sheet1.xml':'<worksheet xmlns="'+ns+'"><cols><col min="1" max="8" width="22" customWidth="1"/></cols><sheetData>'+xml+'</sheetData><pageSetup orientation="landscape"/></worksheet>'
+}),'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')}
+
+const $=s=>document.querySelector(s),app=$('#app'),modal=$('#modal'),local=true,L=window.demoStore,read=(k,f)=>{try{return JSON.parse(L.getItem('sd:'+k)||'null')??f}catch(e){return f}},save=(k,v)=>L.setItem('sd:'+k,JSON.stringify(v))
+let s=local?read('data',seed()):null,user=local?read('user','u0'):null,lang=read('lang','lo'),tab='tables',tid=6,bid='',filter=-1,category='',query='',drawer=false,busy=false,online=true,beep=false,ctx,tm,ready=false,range='today',from='',to='',seen=0,session=read('token',''),deferred
+if(local&&!read('data',null))save('data',s)
+const icons={brand:'M3 11h18a9 9 0 0 1-18 0M6 21h12M9 7c-3-2 2-3 0-5M15 7c-3-2 2-3 0-5',tables:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',menu:'M4 3v7q3 4 6 0V3M7 3v18M19 21V3q-5 2-5 11h5',kitchen:'M6 17v-5Q0 9 4 5q2-2 4 0 4-7 8 0 6-2 6 3 0 3-4 4v9H6zM6 17h12',bills:'M5 3l3 2 4-2 4 2 3-2v18l-3-2-4 2-4-2-3 2zM9 9h6M9 13h6',stats:'M3 3v18h18M8 16v-5M13 16V5M18 16V9',settings:'M3 6h4m4 0h10M3 18h10m4 0h4M3 12h9m4 0h5M7 4h4v4H7zM12 10h4v4h-4zM13 16h4v4h-4z',bag:'M4 7h16l1 14H3zM8 9V6a4 4 0 0 1 8 0v3',print:'M6 8V3h12v5M6 17H2V8h20v9h-4M6 14h12v7H6zM17 11h1',clock:'M12 3a9 9 0 1 1-.01 0M12 7v5l4 2',out:'M10 3H4v18h6M10 12h12m-5-5 5 5-5 5',person:'M12 4a3 3 0 1 1-.01 0M5 20q0-6 7-6t7 6',move:'M3 8h17l-4-4M21 16H4l4 4'}
+const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>',esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),money=n=>Number(n).toLocaleString('en-US'),cash=n=>money(n)+' ₭',time=t=>new Date(t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Vientiane'}),date=t=>new Date(+t+25200000).toISOString().slice(0,10),elapsed=t=>Math.max(0,Math.floor((Date.now()-t)/60000)),num=n=>('0'+n).slice(-Math.max(2,String(n).length)),tname=t=>t?'โต๊ะ '+num(t):'กลับบ้าน'
+const tr=v=>lang==='lo'?(dict[v]||v):v,txt=v=>esc(tr(v)),btn=(name,fn,cl='',ic='')=>'<button type="button" class="'+cl+'" onclick="'+esc(fn)+'">'+(ic?icon(ic):'')+name+'</button>',op=(v,label,sel)=>'<option value="'+esc(v)+'" '+(v==sel?'selected':'')+'>'+esc(label)+'</option>',input=(label,name,v='',type='text',extra='')=>'<label>'+label+'<input type="'+type+'" id="'+name+'" value="'+esc(v)+'" '+extra+'></label>',val=id=>$('#'+id).value,plus=(name,fn)=>btn(name,fn,'primary'),pill=(v,cl)=>'<span class="pill '+cl+'"><i class="dot"></i>'+v+'</span>'
+function translate(el){if(lang!=='lo')return;let w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);while(w.nextNode()){let t=w.currentNode;t.nodeValue=t.nodeValue.replace(pattern,k=>dict[k])}el.querySelectorAll('input[placeholder]').forEach(x=>x.placeholder=tr(x.placeholder))}
+function paint(el,h){el.innerHTML=h;translate(el)}
+function notice(v){let el=modal.open?$('#msg'):$('#toast');if(!el)return;el.textContent=tr(v);clearTimeout(tm);tm=setTimeout(()=>el.textContent='',4200)}
+function pop(title,h){paint(modal,'<div class="between"><h2>'+title+'</h2>'+btn('×','modal.close()','square')+'</div><div id="msg" style="color:#bc3232"></div><div style="height:14px"></div>'+h);if(!modal.open)modal.showModal();modal.scrollTop=0}
+const me=()=>s?.staff.find(u=>u.id===user),admin=()=>me()?.role<2,canPay=()=>admin()||me()?.role===3,bill=()=>s.bills.find(b=>tid?b.table===tid:b.id===bid),key=()=>user+':'+tid+':'+(tid?'':bid),cart=()=>read(key(),[]),pending=()=>read('pending:'+user,[]),brand=()=>'<div class="brand">'+(s?.settings.logo?'<img class="logo" src="'+esc(s.settings.logo)+'">':'<div class="logo">'+icon('brand')+'</div>')+'<div>'+esc(s?.settings.name||'Sabaidee')+'<small>SABAIDEE POS</small></div></div>'
+function photo(m,small=false){return m?.image?'<img class="photo '+(small?'thumb':'')+'" src="'+esc(m.image)+'">':'<span class="photo '+(small?'thumb':'')+'" style="--x:'+((m?.pic||0)%4*100/3)+'%;--y:'+Math.floor((m?.pic||0)/4)*50+'%"></span>'}
+async function api(path,body){let r=await fetch('/api/'+path,{method:body?'POST':'GET',headers:{'Content-Type':'application/json',Authorization:'Bearer '+session},body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(10000)});let res=await r.json();if(!r.ok){if(r.status===401){ready=false;modal.close();user=null;session='';save('token','');render()}throw Object.assign(Error(res.error),{server:true})}return res}
+function setState(data){if(s&&data.seq>seen&&beep){let o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=780;g.gain.value=.055;o.connect(g);g.connect(ctx.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.45);o.stop(ctx.currentTime+.5)}seen=data.seq;s=data}
+async function run(a){if(local){let next=copyData(read('data',s));let r=act(next,user,a);next.jobs.filter(j=>j.state==='queued').forEach(j=>j.state='demo');save('data',next);setState(next);return r}
+let r=await api('command',a);setState(r.state);online=true;return r.result}
+async function cmd(a,done=()=>{}){if(busy)return;busy=true
+try{a.id=uid();let r=await run(a);modal.close();done(r);render();notice(r.order?'✓ '+r.order+' · '+tr('ส่งครัวแล้ว'):'บันทึกแล้ว')}
+catch(e){notice(e.message)}finally{busy=false}}
+async function send(){
+if(busy||!cart().length)return;if(pending().some(x=>x.table===tid&&x.bill===bill()?.id))return notice('รายการรอส่ง')
+let a={id:uid(),lang,type:'send',table:tid,bill:bill()?.id,lines:cart()},k=key()
+if(local){return cmd(a,r=>{save(k,[]);bid=r.bill;drawer=false;tab='tables'})}
+save('pending:'+user,[...pending(),a]);save(k,[]);drawer=false;tab='tables';render();await flush()}
+async function flush(){if(busy||!user||!pending().length)return;busy=true;const k='pending:'+user
+try{while(read(k,[]).length){let a=read(k,[])[0];if(a.error)break;let r=await run(a);save(k,read(k,[]).slice(1));if(!tid&&a.table===0)bid=r.bill;notice('✓ '+r.order+' · '+tr('ส่งครัวแล้ว'))}}
+catch(e){if(e.server&&user){let q=read(k,[]);q[0].error=e.message;save(k,q)}else online=false}
+finally{busy=false;render()}}
+function resolveQueue(){let a=pending()[0];pop('รายการรอส่ง','<p>'+tname(a.table)+' · '+esc(a.error||'')+'</p>'+a.lines.map(l=>'<p>'+esc(l.name)+' × '+l.qty+'</p>').join('')+(a.error?btn('กลับไปแก้ไข','editPending()','wide primary'):btn('ลองอีกครั้ง','modal.close();flush()','wide primary')))}
+function editPending(){let [a,...q]=pending();tid=a.table;bid=a.bill||'';save(key(),[...cart(),...a.lines]);save('pending:'+user,q);modal.close();go('menu')}
+async function sync(){
+if(local||busy||!session)return
+try{let data=await api('state?rev='+(s?.rev??-1)),old=online;if(busy||!session)return;online=true;user=data.user
+if(data.state){setState(data.state)}
+if(!ready){ready=true;seen=s.seq;tab=me().role===4?'kitchen':'tables';tid=1;render()}
+if((data.state||!old)&&!modal.open&&(!ready||tab!=='settings')&&!document.activeElement.matches('input,select,textarea'))render()
+await flush()}catch(e){if(online){online=false;render()}}}
+function loginView(){paint(app,'<div class="center card">'+brand()+'<h2>เข้าสู่ระบบ</h2><form onsubmit="login(event)">'+input('รหัสพนักงาน','pin','','password','inputmode="numeric" required')+'<button class="wide primary">เข้าสู่ระบบ</button></form>'+btn(lang==='lo'?'ไทย':'ລາວ','toggleLang()','wide plain')+(local?'<small>Demo PIN · 1111 / 2222 / 3333 / 4444 / 5555</small>':'')+'</div>')}
+async function login(e){e.preventDefault();try{if(local){user=Object.entries(read('pins',{u0:'1111',u1:'2222',u2:'3333',u3:'4444',u4:'5555'})).find(([k,v])=>v===val('pin'))?.[0];check(user,'รหัสไม่ถูกต้อง');save('user',user);go(me().role===4?'kitchen':'tables')}else{let r=await api('login',{pin:val('pin')});session=r.token;save('token',session);s=null;await sync()}}catch(e){notice(e.message)}}
+async function logout(){if(busy)return;if(!local)await api('logout',{}).catch(()=>{});save('token','');session='';save('user',null);ready=false;user=null;drawer=false;bid='';tid=1;modal.close();render()}
+function toggleLang(){lang=lang==='lo'?'th':'lo';save('lang',lang);render()}
+function go(t){tab=t;drawer=false;query='';category='';render();scrollTo(0,0)}
+function render(){if(!me())return loginView()
+document.documentElement.lang=lang;document.body.style.setProperty('--brand',s.settings.color)
+let u=me(),nav={tables:'โต๊ะอาหาร',menu:'รับออเดอร์',kitchen:'ห้องครัว',bills:'บิล',stats:'รายงาน',settings:'ตั้งค่า'}
+if(u.role===4)nav={kitchen:'ห้องครัว'};if(!admin()){delete nav.stats;delete nav.settings}
+if(!nav[tab])tab=Object.keys(nav)[0]
+let q=pending().length,err=s.jobs.filter(j=>['error','unknown'].includes(j.state)).length
+paint(app,'<header class="bar">'+brand()+'<div class="row">'+pill(local?(window.temporary?(lang==='lo'?'ຊົ່ວຄາວ':'ชั่วคราว'):'ทดลอง'):online?'ออนไลน์':'ออฟไลน์',local?'amber':online?'ok':'red')+btn(lang==='lo'?'ไทย':'ລາວ','toggleLang()')+btn(err||'','jobs()',err?'danger':'square','print')+'<div class="profile desktop"><span class="avatar">'+icon('person')+'</span><div><b>'+esc(u.name)+'</b><br><small>'+roles[u.role]+'</small></div></div>'+btn('','logout()','square plain','out')+'</div></header><div class="shell"><nav>'+Object.entries(nav).map(([k,v])=>btn(v,"go('"+k+"')",tab===k?'active':'',k)).join('')+'</nav><div>'+(err?btn('ตรวจเครื่องพิมพ์ · '+err,'jobs()','danger wide','print'):'')+ (q?btn('รายการรอส่ง · '+q+(pending()[0].error?' · '+esc(pending()[0].error):''),'resolveQueue()','wide amber'):'')+ (['tables','menu'].includes(tab)?'<div class="work"><main>'+ (tab==='tables'?tables():menu())+'</main>'+side()+'</div>':'<main>'+({kitchen,bills,stats,settings}[tab])()+'</main>')+'</div></div>')}
+function choose(t,id=''){tid=t;bid=id;drawer=!!bill();if(!bill())go('menu');else render()}
+function takeaway(){tid=0;bid='';go('menu')}
+const state=b=>b?b.wait?2:1:0,labels=['ว่าง','กำลังทาน','รอชำระ'],colors=['ok','amber','red']
+function tables(){let arr=Array.from({length:s.settings.count},(_,i)=>s.bills.find(b=>b.table===i+1))
+return '<div class="between wrap"><div><h1>โต๊ะอาหาร</h1><small>'+date(Date.now())+' &nbsp; · &nbsp; '+s.settings.count+' โต๊ะ</small></div>'+btn('กลับบ้าน','takeaway()','primary','bag')+'</div><div class="tabs">'+['ทั้งหมด',...labels].map((l,i)=>btn((i?'<i class="dot" style="background:'+['','#219c67','#e59625','#da4955'][i]+'"></i>':'')+l+' '+arr.filter(b=>!i||state(b)===i-1).length,'filter='+(i-1)+';render()',filter===i-1?'on':'')).join('')+'</div><div class="grid">'+arr.map((b,i)=>{let st=state(b),c=colors[st];if(filter>=0&&filter!==st)return ''
+return btn('<div class="between"><span class="number">'+num(i+1)+'</span>'+pill(labels[st],c)+'</div><div class="seat '+c+'">'+icon(b?'menu':'tables')+'</div><div class="between">'+(b?'<small>'+elapsed(b.at)+' นาที</small><b>'+cash(total(items(s,b.id)))+'</b>':'<small class="ghost">เปิดโต๊ะ</small><span class="ghost">＋</span>')+'</div>','choose('+(i+1)+')','table '+(i+1===tid?'selected':''))}).join('')+'</div>'+s.bills.filter(b=>!b.table).map(b=>btn('กลับบ้าน · '+time(b.at)+' · '+cash(total(items(s,b.id))),"choose(0,'"+b.id+"')",'wide soft','bag')).join('')}
+function menu(){return '<div class="between"><h1>'+tname(tid)+'</h1>'+btn('เปลี่ยนโต๊ะ',"go('tables')",'','tables')+'</div><br><input type="search" value="'+esc(query)+'" placeholder="ค้นหาเมนู" oninput="query=this.value;paint(document.getElementById(\'dishes\'),dishes())"><div class="tabs">'+['',...new Set(s.menu.map(m=>m.cat))].map((v,i)=>btn(esc(v||'ทั้งหมด'),'category='+JSON.stringify(v)+';render()',category===v?'on':'')).join('')+'</div><div class="grid" id="dishes">'+dishes()+'</div>'}
+function dishes(){return s.menu.filter(m=>m.on&&(!category||category===m.cat)&&(m.name+' '+tr(m.name)).toLowerCase().includes(query.toLowerCase())).map(m=>btn(photo(m)+'<b>'+esc(m.name)+'</b><div class="between">'+cash(m.price)+'<span class="plus">+</span></div>',"custom('"+m.id+"')",'dish')).join('')||'<div class="empty">ไม่พบรายการ</div>'}
+function custom(id){let m=s.menu.find(m=>m.id===id);pop(esc(m.name),photo(m)+'<h2 class="sum">'+cash(m.price)+'</h2>'+(m.pic<7||m.options.includes('เผ็ด')?'<select id="spice">'+['ปกติ','ไม่เผ็ด','เผ็ดน้อย','เผ็ดกลาง','เผ็ดมาก'].map(v=>op(v,v)).join('')+'</select>':'')+m.options.split(',').filter(Boolean).map(o=>'<label><input type="checkbox" class="opt" value="'+esc(o)+'"> '+esc(o)+'</label>').join('')+input('หมายเหตุ','note','','text','maxlength="180"')+'<div class="row">'+btn('−','step(-1)')+'<b id="qty">1</b>'+btn('+','step(1)')+btn('เพิ่มรายการ',"add('"+id+"')",'primary grow')+'</div>')}
+function step(i){$('#qty').textContent=Math.min(999,Math.max(1,+$('#qty').textContent+i))}
+function add(id){let m=s.menu.find(m=>m.id===id),note=[$('#spice')?.selectedIndex?val('spice'):'',...Array.from(document.querySelectorAll('.opt:checked'),x=>x.value),val('note')].filter(Boolean).join(', '),ls=cart(),qty=+$('#qty').textContent,x=ls.find(l=>l.id===id&&l.note===note&&l.price===m.price)
+if(x)x.qty+=qty;else ls.push({id,name:m.name,price:m.price,note,qty});save(key(),ls);modal.close();render();notice('เพิ่มรายการแล้ว')}
+function change(i,n){let l=cart();l[i].qty+=n;save(key(),l.filter(x=>x.qty));render()}
+function line(x,i){let m=s.menu.find(m=>m.id===(x.menu||x.id));return '<div class="line"><div class="row">'+photo(m,true)+'<div class="grow"><b>'+esc(x.name)+'</b><small>'+x.qty+' × '+money(x.price)+'</small></div><b class="price">'+cash(x.qty*x.price)+'</b></div><small class="note">'+esc(x.note)+'</small>'+(i!=null?'<div class="row">'+btn('−','change('+i+',-1)')+x.qty+btn('+','change('+i+',1)')+'</div>':'')+'</div>'}
+function side(){let b=bill(),ls=cart(),old=b?items(s,b.id):[],sum=total(old)+total(ls)
+return '<aside class="'+(drawer?'open':'')+'"><div class="between"><h2>'+tname(tid)+'</h2>'+ (b?pill(labels[state(b)],colors[state(b)]):'')+btn('×','drawer=false;render()','mobile square')+'</div>'+(b?'<div class="row">'+btn('ย้ายโต๊ะ','move(false)','grow','move')+btn('รวมบิล','move(true)','grow')+'</div>':'')+'<div class="cart">'+(ls.length?'<b>รายการใหม่</b>'+ls.map(line).join('')+'<hr>':'')+(old.length?'<small>ส่งครัวแล้ว · '+time(b.at)+'</small>'+old.map(x=>line(x)).join(''):'')+(!old.length&&!ls.length?'<div class="empty">'+icon('bills')+'ยังไม่มีรายการ</div>':'')+'</div><div class="between"><b>รวมทั้งหมด</b><b class="sum">'+cash(sum)+'</b></div>'+(tab==='tables'?btn('＋ เพิ่มอาหาร',"go('menu')",'wide '+(b?'soft':'primary')):'')+(ls.length?btn('ส่งเข้าครัว · '+cash(total(ls)),'send()','wide primary cta','kitchen'):b?btn('รอชำระ','markWait()','wide soft')+(canPay()?btn('ชำระเงิน','pay()','primary wide cta'):'')+(admin()?btn('จัดการบิล','manageBill()','plain wide'):''):'')+'</aside>'+btn(tname(tid)+' · '+(ls.length?'ส่งเข้าครัว':'ดูบิล')+'<b>'+cash(sum)+'</b>','drawer=true;render()','primary mobile basket cta','bills')}
+function markWait(){cmd({type:'wait',bill:bill().id})}
+function move(merge){let opts=Array.from({length:s.settings.count},(_,i)=>i+1).filter(t=>t!==tid&&!!s.bills.find(x=>x.table===t)===merge);if(cart().length)return notice('ส่งรายการใหม่ก่อน');pop(merge?'รวมบิล':'ย้ายโต๊ะ',opts.length?'<select id="target">'+opts.map(t=>op(t,tname(t))).join('')+'</select><br><br>'+btn('ยืนยัน','doMove('+merge+')','wide primary'):'ไม่พบรายการ')}
+function doMove(merge){let table=+val('target');cmd({type:merge?'merge':'move',table,target:s.bills.find(b=>b.table===table)?.id,bill:bill().id},()=>{tid=table})}
+function manageBill(){let b=bill();pop(tname(tid),items(s,b.id).map(x=>'<div class="between line">'+esc(x.name)+btn(cash(x.price)+' ✎',"price('"+x.id+"')")+'</div>').join('')+input('เหตุผลที่ยกเลิก','why')+btn('ยกเลิกบิล',"if(confirm(tr('ยืนยัน')))cmd({type:'cancel',bill:bill().id,reason:val('why')},()=>drawer=false)",'danger wide'))}
+function price(line){let n=prompt(tr('ราคาใหม่'));if(n)cmd({type:'price',line,price:+n,bill:bill().id})}
+let checkout
+function pay(){let b=bill(),ls=items(s,b.id);checkout={bill:b.id,ls,snapshot:JSON.stringify(ls.map(x=>[x.id,x.qty,x.price]))}
+pop('ชำระเงิน · '+tname(tid),'<small>แบ่งบิลโดยเลือกจำนวนที่จ่าย</small>'+ls.map((x,i)=>'<div class="between line"><div class="grow">'+esc(x.name)+'<small>'+money(x.price)+' × '+x.qty+' = '+cash(x.price*x.qty)+'</small></div><select style="width:70px" id="part'+i+'" onchange="calc()">'+Array.from({length:x.qty+1},(_,n)=>op(n,n,x.qty)).join('')+'</select></div>').join('')+input('ส่วนลด','discount',0,'number','min="0" oninput="calc()" '+(admin()?'':'disabled'))+'<div class="between"><b>ยอดสุทธิ</b><b class="sum" id="net"></b></div><br><select id="method" onchange="calc()">'+methods.map(m=>op(m,m)).join('')+'</select><div id="cashbox">'+input('รับเงิน','received','','number','placeholder="พอดี" oninput="calc()"')+'<div class="between">เงินทอน<b id="change"></b></div></div><div id="bank"></div><br>'+btn('ยืนยันรับเงิน','finish()','wide primary cta'));calc()}
+function calc(){let parts={},sum=0;checkout.ls.forEach((x,i)=>{parts[x.id]=+val('part'+i);sum+=parts[x.id]*x.price})
+let discount=+val('discount'),net=sum-discount,method=val('method'),c=method===methods[0],received=c&&val('received')?+val('received'):net
+$('#net').textContent=cash(net);$('#cashbox').hidden=!c;$('#change').textContent=cash(received-net)
+paint($('#bank'),c?'':(method===methods[2]&&s.settings.qr?'<img class="qr" src="'+esc(s.settings.qr)+'">':'')+'<p class="note">ตรวจเงินเข้าบัญชีก่อนยืนยัน</p>')
+return {type:'pay',bill:checkout.bill,snapshot:checkout.snapshot,parts,cash:received,discount,method}}
+function finish(){cmd(calc(),r=>{drawer=false;tab='tables';receipt(r.receipt)})}
+function receipt(id){let r=s.sales.find(x=>x.id===id);pop('ใบเสร็จ','<div class="paper" id="slip"><h2>'+esc(s.settings.name)+'</h2><b>'+r.id+' · '+tname(r.table)+'</b><p>'+date(r.at)+' '+time(r.at)+' · '+esc(r.staff)+'</p>'+r.lines.map(x=>'<div class="line">'+esc(x.name)+'<div class="between">'+x.qty+' × '+money(x.price)+'<b>'+money(x.qty*x.price)+'</b></div></div>').join('')+'<p>ส่วนลด '+cash(r.discount)+'</p><h3>ยอดสุทธิ '+cash(r.net)+'</h3><p>'+r.method+' · '+cash(r.net+r.change)+'</p><p>เงินทอน '+cash(r.change)+'</p></div><hr>'+btn('พิมพ์ใบเสร็จ',"printBox('slip')",'wide primary','print'))}
+function printBox(id){let paper=id==='report'?'A4':s.settings.paper;$('#paper').innerHTML='<style>@media print{@page{size:'+(paper==='A4'?'A4':'auto')+';margin:'+(paper==='A4'?'12mm':'2mm')+'}#paper{width:'+(paper==='A4'?'auto':paper-10+'mm')+'}}</style>'+$('#'+id).innerHTML;window.print()}
+function bills(){return '<h1>บิล</h1><br><div class="cols"><div class="card stack"><h3>บิลเปิดอยู่</h3>'+s.bills.map(b=>btn(tname(b.table)+' · '+time(b.at)+' · '+cash(total(items(s,b.id))),"go('tables');choose("+b.table+",'"+b.id+"')",b.wait?'red':'soft')).join('')+'</div><div class="card stack"><h3>ใบเสร็จ</h3>'+s.sales.slice().reverse().map(r=>btn(r.id+' · '+tname(r.table)+' · '+cash(r.net),"receipt('"+r.id+"')")).join('')+'</div></div>'}
+function ticket(o){return '<div class="paper" id="slip"><h2>'+o.id+' · '+tname(o.table)+'</h2>'+date(o.at)+' '+time(o.at)+' · '+esc(o.staff)+'<hr>'+o.lines.map(l=>'<h3>'+l.qty+' × '+esc(l.name)+'</h3><p>'+esc(l.note)+'</p>').join('')+'</div>'}
+function showJob(id){let j=s.jobs.find(x=>x.id===id);pop('ใบสั่งครัว',ticket(j.order)+'<hr>'+btn('พิมพ์ด้วยตนเอง',"printBox('slip')",'primary wide','print'))}
+function jobs(){pop('คิวพิมพ์', (admin()?btn('ทดสอบพิมพ์',"cmd({type:'test'},()=>setTimeout(jobs,150))",'wide soft','print'):'')+s.jobs.slice().reverse().map(j=>'<div class="between line"><div>'+esc(j.order.id)+' · '+time(j.at)+'<small>'+({queued:'รอพิมพ์',printing:'กำลังพิมพ์',printed:'ส่งไปเครื่องพิมพ์แล้ว',demo:'จำลองสำเร็จ',error:'พิมพ์ไม่สำเร็จ',unknown:'ตรวจเครื่องพิมพ์'})[j.state]+'</small><small>'+esc(j.error||'')+'</small></div>'+btn('ดูใบสั่ง',"showJob('"+j.id+"')")+(admin()&&['error','unknown'].includes(j.state)?btn('ลองอีกครั้ง',"if(confirm(tr('ตรวจว่าไม่มีใบพิมพ์ซ้ำ')))cmd({type:'retry',key:'"+j.id+"'})",'danger'):'')+'</div>').join(''))}
+function sound(){ctx=ctx||new AudioContext();ctx.resume();beep=!beep;render()}
+function kitchen(){let cards=s.orders.map(o=>{let ls=o.lines.filter(x=>(x.qty||x.paid)&&x.stage<3);if(!ls.length)return ''
+let min=elapsed(o.at),late=min>=s.settings.late
+return '<div class="card '+(late?'warn':'')+'"><div class="between"><h2>'+tname(o.table)+'</h2>'+pill(min+' นาที',late?'red':'ok')+'</div><small>'+o.id+' · '+time(o.at)+' · '+esc(o.staff)+'</small>'+ls.map(x=>'<div class="line"><h3>'+(x.qty+(x.paid||0))+' × '+esc(x.name)+'</h3><p class="note">'+esc(x.note)+'</p><div class="between">'+pill(stages[x.stage],['amber','','ok'][x.stage])+btn('→ '+stages[x.stage+1],"cmd({type:'stage',line:'"+x.id+"',from:"+x.stage+"})",'soft')+'</div></div>').join('')+'</div>'}).join('')
+return '<div class="between"><h1>ห้องครัว</h1>'+btn(beep?'ปิดเสียง':'เปิดเสียง','sound()','soft')+'</div><br><div class="cols">'+(cards||'<div class="empty">ไม่มีรายการค้าง</div>')+'</div>'}
+function salesData(){
+let today=date(Date.now()),rows=s.sales.filter(r=>range==='today'?date(r.at)===today:range==='month'?date(r.at).slice(0,7)===today.slice(0,7):date(r.at)>=(from||'')&&date(r.at)<=(to||'9999'))
+let net=0,cost=0,complete=true,groups=[new Map(),new Map(),new Map(),new Map()]
+function inc(i,k,n){groups[i].set(k,(groups[i].get(k)||0)+n)}
+for(let r of rows){net+=r.net;inc(1,time(r.at).slice(0,2)+':00',1);inc(2,r.staff,r.net);inc(3,r.method,r.net);for(let x of r.lines){inc(0,x.name,x.qty);if(x.cost==null)complete=false;cost+=x.cost*x.qty}}
+return {rows,net,cost,complete,groups:groups.map(m=>Array.from(m).sort((a,b)=>b[1]-a[1]))}}
+const groupNames=['เมนูขายดี','ช่วงเวลาขายดี','ยอดตามแคชเชียร์','ช่องทางชำระ']
+function stats(){let {rows,net,cost,complete,groups}=salesData()
+return '<div class="between wrap"><h1>รายงาน</h1><div class="row">'+btn('Excel','excel()','soft')+btn('PDF / พิมพ์',"printBox('report')",'primary','print')+'</div></div><div class="tabs">'+['today','month','custom'].map((k,i)=>btn(['วันนี้','เดือนนี้','เลือกช่วงวันที่'][i],"range='"+k+"';render()",range===k?'on':'')).join('')+'</div>'+(range==='custom'?'<div class="row">'+input('จาก','from',from,'date','onchange="from=this.value;render()"')+input('ถึง','to',to,'date','onchange="to=this.value;render()"')+'</div>':'')+'<div id="report" class="stack"><h3>'+esc(s.settings.name)+' · '+(range==='custom'?from+' – '+to:date(Date.now()).slice(0,range==='month'?7:10))+'</h3><div class="metrics">'+[['ยอดขาย',cash(net)],['ออเดอร์',s.orders.filter(o=>range==='today'?date(o.at)===date(Date.now()):range==='month'?date(o.at).slice(0,7)===date(Date.now()).slice(0,7):date(o.at)>=(from||'')&&date(o.at)<=(to||'9999')).length],['บิลชำระแล้ว',rows.length],['เฉลี่ยต่อบิล',cash(Math.round(net/(rows.length||1)))],['ต้นทุน',complete?cash(cost):'—'],['กำไรขั้นต้น',complete?cash(net-cost):'—']].map(([l,v])=>'<div class="card"><small>'+l+'</small><h2>'+v+'</h2></div>').join('')+'</div><div class="cols">'+groups.map((g,i)=>'<div class="card"><h3>'+groupNames[i]+'</h3><hr>'+g.map(([k,n])=>'<div class="between">'+esc(k)+'<b>'+(i>1?cash(n):n)+'</b></div><div class="meter"><i style="width:'+100*n/(g[0][1]||1)+'%"></i></div>').join('')+'</div>').join('')+'</div></div>'}
+const file=(label,id)=>input(label,id,'','file','accept="image/jpeg,image/png,image/webp"')
+async function pic(id,orig){let f=$('#'+id).files[0];if(!f)return orig||'';let img=await createImageBitmap(f),c=document.createElement('canvas'),k=Math.min(1,540/Math.max(img.width,img.height));c.width=img.width*k;c.height=img.height*k;c.getContext('2d').drawImage(img,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.87)}
+function settings(){let g=s.settings
+return '<h1>ตั้งค่า</h1><br><div class="cols"><div class="stack"><div class="card"><h3>ร้านอาหาร</h3>'+input('ชื่อร้าน','shop',g.name)+file('โลโก้','logo')+file('QR รับเงิน','qr')+input('สีประจำร้าน','color',g.color,'color','style="height:47px"')+input('จำนวนโต๊ะ','count',g.count,'number')+input('เตือนเมื่อเกิน (นาที)','late',g.late,'number')+'<label>กระดาษ<select id="size">'+['58','80','A4'].map(k=>op(k,k==='A4'?k:k+' mm',g.paper)).join('')+'</select></label><label><input type="checkbox" id="stock" '+(g.stock?'checked':'')+'> เปิดสต็อกวัตถุดิบ</label>'+btn('บันทึก','saveShop()','wide primary')+'</div>'+(g.stock?'<div class="card"><h3>วัตถุดิบ</h3>'+s.stock.map(x=>btn(esc(x.name)+' · '+x.qty,"stockEdit('"+x.id+"')",'wide')).join('')+btn('เพิ่มวัตถุดิบ','stockEdit()','soft')+'</div>':'')+'<div class="card"><h3>พนักงาน</h3>'+s.staff.map(u=>'<div class="between line">'+esc(u.name)+'<small>'+roles[u.role]+'</small></div>').join('')+(me().role===0?btn('เพิ่มพนักงาน','staffEdit()','wide soft'):'')+'</div><div class="card stack">'+btn('คิวพิมพ์','jobs()','soft','print')+(deferred?btn('ติดตั้งแอป','deferred.prompt()'):'')+(me().role===0?btn('สำรองข้อมูล','backup()')+input('กู้คืนข้อมูล','restore','','file','accept=".json" onchange="restoreData(this)"'):'')+btn('ประวัติ','historyLog()')+(local?btn('เริ่มตัวอย่างใหม่','resetDemo()','danger'):'')+'</div></div><div class="card"><div class="between"><h3>จัดการเมนู</h3>'+btn('＋ เพิ่มเมนู','edit()','primary')+'</div>'+s.menu.map(m=>'<div class="line row">'+photo(m,true)+'<div class="grow">'+esc(m.name)+'<small>'+cash(m.price)+'</small></div>'+btn(m.on?'ขาย':'ปิด',"switchM('"+m.id+"')",m.on?'ok':'red')+btn('✎',"edit('"+m.id+"')")+'</div>').join('')+'</div></div>'}
+async function saveShop(){let value={name:val('shop'),color:val('color'),paper:val('size'),late:+val('late'),count:+val('count'),stock:$('#stock').checked,logo:await pic('logo',s.settings.logo),qr:await pic('qr',s.settings.qr)};cmd({type:'settings',value})}
+function switchM(id){let m=s.menu.find(x=>x.id===id);cmd({type:'menu',value:{...m,on:!m.on}})}
+function stockEdit(key){let r=s.stock.find(x=>x.id===key);pop('วัตถุดิบ',input('ชื่อและหน่วย','raw',r?.name,'text',r?'disabled':'')+input('คงเหลือ','amount',r?.qty||0,'number')+btn('บันทึก',"cmd({type:'stock',name:val('raw'),qty:+val('amount'),key:'"+(key||'')+"'})",'wide primary'))}
+let editing
+function edit(id){let m=editing=s.menu.find(x=>x.id===id)||{pic:0,on:true,recipe:{}}
+pop('จัดการเมนู',input('ชื่ออาหาร','food',m.name)+input('หมวดหมู่','cat',m.cat,'text','list="cats"')+'<datalist id="cats">'+[...new Set(s.menu.map(m=>m.cat))].map(c=>op(c,c)).join('')+'</datalist><div class="row">'+input('ราคา','price',m.price,'number')+input('ต้นทุน','cost',m.cost??'','number')+'</div>'+input('ตัวเลือก คั่นด้วย ,','options',m.options)+file('รูปอาหาร','foodpic')+(s.settings.stock?s.stock.map(r=>input(esc(r.name),'r'+r.id,m.recipe[r.id]||0,'number')).join(''):'')+btn('บันทึก','saveMenu()','primary wide'))}
+async function saveMenu(){let recipe={...editing.recipe};if(s.settings.stock)for(let r of s.stock){let v=+val('r'+r.id);if(v)recipe[r.id]=v;else delete recipe[r.id]}
+cmd({type:'menu',value:{...editing,name:val('food'),cat:val('cat'),price:+val('price'),cost:val('cost')===''?null:+val('cost'),options:val('options'),recipe,image:await pic('foodpic',editing.image)}})}
+function staffEdit(){pop('เพิ่มพนักงาน',input('ชื่อ','staff')+'<select id="role">'+roles.map((r,i)=>i?op(i,r):'').join('')+'</select>'+input('รหัสพนักงาน','newpin','','password')+btn('บันทึก','saveStaff()','primary wide'))}
+function saveStaff(){let pin=val('newpin'),pins=read('pins',{u0:'1111',u1:'2222',u2:'3333',u3:'4444',u4:'5555'})
+if(!/^\d{6,12}$/.test(pin)||Object.values(pins).includes(pin))return notice('ใช้รหัสใหม่ 6–12 หลัก')
+cmd({type:'staff',name:val('staff'),role:+val('role'),pin},r=>{if(local)save('pins',{...pins,[r.staff]:pin})})}
+function historyLog(){pop('ประวัติ',s.log.map(x=>'<div class="line">'+date(x.at)+' '+time(x.at)+' · '+esc(x.staff)+'<br>'+esc(x.type)+' · '+esc(x.detail)+'</div>').join(''))}
+function resetDemo(){if(confirm(tr('ยืนยัน'))){if(db)Object.keys(db).filter(k=>k.startsWith('sd:')).forEach(k=>db.removeItem(k));location.reload()}}
+async function backup(){let data=local?{state:s,pins:read('pins',null)}:await api('backup');download('POS-'+date(Date.now())+'.json',JSON.stringify(data),'application/json')}
+async function restoreData(el){if(!el.files[0]||!confirm(tr('แทนที่ข้อมูลทั้งหมด')))return
+try{let data=JSON.parse(await el.files[0].text());check(data.state.version===1&&data.state.staff[0].role===0&&Array.isArray(data.state.orders));if(local){save('data',data.state);save('user','u0');save('pins',data.pins)}else await api('restore',data);location.reload()}catch(e){notice(e.message)}}
+window.addEventListener('offline',()=>{if(!local){online=false;render()}})
+window.addEventListener('online',()=>{if(!local)sync()})
+window.addEventListener('storage',e=>{if(local&&e.key==='sd:data'){setState(read('data',s));if(!modal.open)render()}})
+window.addEventListener('beforeinstallprompt',e=>{deferred=e})
+if('serviceWorker'in navigator&&location.protocol!=='file:'&&!window.solo)navigator.serviceWorker.register('sw.js')
+setInterval(sync,2000);setInterval(()=>{if(!modal.open&&user&&['tables','kitchen'].includes(tab)&&!drawer)render()},30000)
+render();sync()
+</script></body></html>
